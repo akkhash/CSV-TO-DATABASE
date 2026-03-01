@@ -1,0 +1,11 @@
+id,name,department,salary,join_date,performance_score
+1,Alice Smith,Engineering,120000,2021-03-15,85
+2,Bob Johnson,Marketing,85000,2022-01-10,92
+3,Charlie Brown,Sales,95000,2020-11-20,78
+4,Diana Prince,Engineering,135000,2019-06-05,96
+5,Evan Wright,HR,75000,2023-02-28,88
+6,Fiona Gallagher,Sales,105000,2021-08-12,90
+7,George Miller,Marketing,90000,2022-04-18,82
+8,Hannah Abbott,Engineering,115000,2022-09-01,91
+9,Ian Malcolm,Research,140000,2018-05-15,95
+10,Jane Doe,HR,80000,2021-12-01,84

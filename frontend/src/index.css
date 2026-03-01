@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-marble text-obsidian font-sans antialiased min-h-screen relative overflow-x-hidden;
+  }
+
+  /* Noise Texture Overlay */
+  body::before {
+    content: "";
+    @apply absolute inset-0 w-full h-full pointer-events-none opacity-[0.03] bg-noise mix-blend-multiply z-0 fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+
+  /* Premium Neo-Brutalist Card */
+  .card {
+    @apply relative z-10 bg-white border-2 border-obsidian rounded-none shadow-brutal-black transition-all duration-300;
+  }
+
+  .card:hover {
+    @apply translate-x-1 -translate-y-1 shadow-brutal-black-lg;
+  }
+
+  /* Elegant Input Field */
+  .input-field {
+    @apply w-full bg-white border-2 border-obsidian text-obsidian px-5 py-3 focus:outline-none focus:border-gold focus:ring-0 focus:shadow-brutal-gold transition-all duration-200 placeholder-gray-400 rounded-none;
+  }
+
+  /* Core Buttons */
+  .btn {
+    @apply relative overflow-hidden bg-obsidian text-white font-bold py-3 px-8 border-2 border-obsidian shadow-brutal-gold rounded-none inline-flex items-center justify-center gap-2 transition-all duration-300 transform active:translate-y-1 active:translate-x-1 active:shadow-none;
+  }
+
+  .btn::before {
+    content: '';
+    @apply absolute top-0 left-[-100%] w-full h-full bg-gradient-to-r from-transparent via-white/10 to-transparent skew-x-12 transition-all duration-500 z-0;
+  }
+
+  .btn:hover::before {
+    content: '';
+    @apply absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/5 pointer-events-none;
+  }
+
+  /* Highlight Text for gradients */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold via-black to-gold;
+  }
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-marble border-l border-obsidian;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-obsidian rounded-none;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gold;
+}
